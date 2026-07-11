@@ -1,0 +1,25 @@
+body {
+  background-color: aliceblue;
+}
+
+.navbar-boutik {
+  background: linear-gradient(135deg, #1971c2, #4dabf7);
+}
+
+.card-boutik {
+  background: linear-gradient(135deg, #4dabf7, #ffffff);
+  border: none;
+}
+
+footer.footer-boutik {
+  background: linear-gradient(135deg, #1971c2, #4dabf7);
+  color: white;
+  padding: 14px 0;
+  text-align: center;
+  margin-top: 40px;
+}
+
+footer.footer-boutik a {
+  color: white;
+  text-decoration: none;
+}
